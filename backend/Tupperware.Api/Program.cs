@@ -1,9 +1,18 @@
+using Tupperware.Application.Interfaces;
+using Tupperware.Application.Services;
+using Tupperware.Infrastructure.Repositories;
+
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddScoped<IProdutoService, ProdutoService>();
+builder.Services.AddScoped<IProdutoRepository, ProdutoRepository>();
+builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
+
+app.MapControllers();
 
 if (app.Environment.IsDevelopment())
 {

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tupperware.Api/Tupperware.Api.csproj" />
+  <Project Path="Tupperware.Application/Tupperware.Application.csproj" />
+  <Project Path="Tupperware.Domain/Tupperware.Domain.csproj" />
+  <Project Path="Tupperware.Infrastructure/Tupperware.Infrastructure.csproj" />
+</Solution>
