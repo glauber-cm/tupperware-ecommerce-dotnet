@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tupperware.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8ca31303d198e3b4a6eead08ed3721873edd1d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da8d0d48bf6dd7b049b26527235e47701d811c94")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tupperware.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tupperware.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

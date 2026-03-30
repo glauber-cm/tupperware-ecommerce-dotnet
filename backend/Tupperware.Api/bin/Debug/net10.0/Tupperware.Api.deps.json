@@ -10,6 +10,7 @@
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": "10.0.5",
           "Microsoft.EntityFrameworkCore.Design": "10.0.5",
+          "Microsoft.EntityFrameworkCore.SqlServer": "10.0.5",
           "Swashbuckle.AspNetCore": "10.1.5",
           "Tupperware.Application": "1.0.0",
           "Tupperware.Infrastructure": "1.0.0"
